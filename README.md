@@ -1,27 +1,22 @@
-<!-- ================================================= --> 
-<!-- UFUOMA OGEDEGBE — INTERACTIVE README --> 
-<!-- ================================================= --> 
+<!-- ================================================= -->
+<!-- UFUOMA OGEDEGBE — INTERACTIVE README -->
+<!-- ================================================= -->
 
 <p align="center">
- <img src="https://readme-typing-svg.herokuapp.com?size=28&color=36BCF7&center=true&vCenter=true&width=900&height=60&lines=Hi%2C+I'm+Ufuoma+Ogedegbe+👋;Full-Stack+Software+Engineer+(AI+Systems+%26+Automation);Building+Intelligent+Automation+at+Scale" />
+ <img src="https://readme-typing-svg.herokuapp.com?size=28&color=36BCF7&center=true&vCenter=true&width=900&height=60&lines=Hi%2C+I'm+Ufuoma+Ogedegbe+👋;AI+Agent+%26+Full-Stack+Systems+Engineer;LangGraph+%7C+FastAPI+%7C+Django+%7C+n8n" />
 </p>
 
 <p align="center">
  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:1E3C72&height=200&section=header&text=Ufuoma%20Ogedegbe&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 </p>
 
-<h2 align="center"> 🧠 Full-Stack Software Engineer (AI Systems & Automation) </h2>
+<h2 align="center"> 🧠 AI Agent & Full-Stack Systems Engineer </h2>
 <p align="center"> 🌍 Nigeria · Open to Global Remote & International Opportunities </p>
 
 ---
 
 ## 🚀 Professional Summary
-I build **AI-powered automation systems, intelligent AI agent workflows, scalable backend platforms, and modern web & mobile applications**. Focused on **production-ready, business-impact solutions**, I merge **AI agents, workflow automation, backend engineering, and cross-platform frontend/mobile development** to deliver robust, intelligent systems.
-💡 Currently advancing my specialization via Cyberial Lab (Introduction to AI & LLMs) and the 3MTT / DeepTech Agentic AI Course.
----
-
-## 📄 Resume (Full Professional Profile)
-👉 [View PDF Resume](https://drive.google.com/file/d/1hg_9LE2A25jmAE1LBgHiuVTrZkc8b3BM/view?usp=sharing)
+I build **production-grade AI agent systems, stateful multi-agent workflows, secure Python backends, and end-to-end automation pipelines**. Focused on **fault tolerance, data privacy, and real business impact**, I combine **LangGraph, FastAPI, Django REST Framework, and n8n** with modern **React & TypeScript** interfaces to ship containerized systems from prototype to cloud deployment.
 
 ---
 
@@ -32,7 +27,7 @@ I build **AI-powered automation systems, intelligent AI agent workflows, scalabl
 
 <br/>
 
-_Industry-recognized certifications across backend engineering, AI, automation, and no-code platforms._
+_Industry-recognized certifications across backend engineering, AI systems, and workflow automation._
 
 <br/>
 
@@ -61,15 +56,15 @@ _Industry-recognized certifications across backend engineering, AI, automation, 
   <img src="https://img.shields.io/badge/Certified-Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white"/>  
   👉 [View Certificate](https://drive.google.com/file/d/1ZzS28ba1PODJPb9XA2wMIDE2rWpkl6U/view)
 
+- **Workflow Automation (n8n · Make)**  
+  <img src="https://img.shields.io/badge/Automation-n8n-EA4B71?style=flat&logo=n8n&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Workflow-Make-6D00CC?style=flat"/>  
+  👉 [View Certificate](https://drive.google.com/file/d/1ZqD0q_A8nCh5X-T0CNDYt8k-rRkEHbvw/view)
+
 - **Bubble.io No-Code / Low-Code Development**  
   <img src="https://img.shields.io/badge/No--Code-Bubble-2C74FF?style=flat&logo=bubble&logoColor=white"/>
   <img src="https://img.shields.io/badge/Low--Code-Builder-5A67D8?style=flat"/>  
   👉 [View Certificate](https://drive.google.com/file/d/1EWG1JVdMgY36qMaKZfKDBeqSVJE4TY20/view)
-
-- **No-Code Automation (n8n · Zapier · Make)**  
-  <img src="https://img.shields.io/badge/Automation-n8n-EA4B71?style=flat&logo=n8n&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Zapier-Make-FE7A16?style=flat&logo=zapier&logoColor=white"/>  
-  👉 [View Certificate](https://drive.google.com/file/d/1ZqD0q_A8nCh5X-T0CNDYt8k-rRkEHbvw/view)
 
 - **ALX Professional Foundations**  
   <img src="https://img.shields.io/badge/Professional-Skills-000000?style=flat"/>
@@ -85,35 +80,35 @@ _Industry-recognized certifications across backend engineering, AI, automation, 
 
 ---
 
-## ⚡ Highlighted AI & Automation Features Learned
-Key technical capabilities unlocked through advanced Generative AI training with **Deep-Tech Africa & 3MTT Nigeria** that directly scale my AI Agent & Automation workflows:
-
-- 🤖 **Autonomous AI Agent Workflows:** Designing self-correcting agent loops (using LangChain & LangGraph) that plan, execute, and evaluate multi-step tasks autonomously.
-- ⚙️ **Function Calling & Tool Integration:** Enabling LLMs to query external databases, invoke APIs, and trigger production webhook events seamlessly.
-- 📚 **Retrieval-Augmented Generation (RAG):** Implementing vector stores, embeddings, and context-retrieval pipelines to eliminate AI hallucination on custom domain data.
-- 🔀 **Multi-Agent Orchestration:** Building collaborative multi-agent architectures where specialized agents communicate to solve enterprise problems.
-- 🔌 **Intelligent Process Automation (IPA):** Combining deterministic workflows (n8n/Make) with LLM reasoning nodes for end-to-end operational automation.
+## ⚡ Highlighted AI & Automation Capabilities
+- 🤖 **Stateful AI Agent Workflows:** Designing fault-tolerant agent loops with **LangGraph & LangChain**, PostgreSQL checkpointing, and Human-in-the-Loop (HITL) approval gates.
+- ⚙️ **Function Calling & Tool Integration:** Enabling LLMs to query external databases, invoke APIs, and trigger production webhook events with structured outputs.
+- 📚 **Corrective RAG (CRAG):** Implementing vector stores (`PGVector`), embeddings, and retrieval pipelines to ground responses on custom domain data.
+- 🔀 **Multi-Agent Orchestration:** Coordinating specialized agent roles to automate complex, multi-step operational workflows.
+- 🔌 **Intelligent Process Automation (IPA):** Pairing deterministic **n8n & Make** pipelines with LLM reasoning nodes for end-to-end automation.
 
 ---
 
 ## 🧩 Core Capabilities
-- AI Agent Architecture & Execution Logic (LangChain · LangGraph)  
-- Workflow Automation (n8n · Zapier · Make)  
-- API Design, Integration & Orchestration  
-- Backend Engineering (Django · Node.js · Express)  
-- Frontend Engineering (React.js · Tailwind CSS)  
-- Mobile App Development (React Native · Expo)  
-- Fullstack MERN Development  
-- Intelligent Decision & Task Automation  
-- Database Design & Optimization  
-- Remote-First · Async · Agile Collaboration  
+- AI Agent Architecture & Orchestration (LangGraph · LangChain)
+- Backend & Real-Time APIs (FastAPI · Django REST Framework · Celery · Redis)
+- Workflow Automation (n8n · Make · Webhooks)
+- Security & Observability (JWT/OAuth2 · RBAC · Rate Limiting · PII Redaction · Prometheus · Grafana)
+- Frontend Interfaces (React.js · TypeScript · Tailwind CSS)
+- Database Design & Optimization (PostgreSQL · PGVector · MongoDB)
+- Containerization & CI/CD (Docker · GitHub Actions · Helm)
+- Remote-First · Async · Agile Collaboration
 
 ---
 
 ## 💻 Selected Projects
-<div style="display: flex; overflow-x: auto; gap: 16px; padding: 8px;">
-<!-- Project Cards (kept as-is from your template) -->
-</div>
+
+| Project | Overview | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **WealthWise** | Autonomous AI financial advisor with automated expense categorization, predictive budgeting alerts, and async LangGraph trigger pipelines. | Python, Django REST, LangGraph, PostgreSQL, Celery, Redis, React, TypeScript, Docker | [Live Demo](https://wealthwise-c28t.onrender.com) · [GitHub](https://github.com/ufuos/wealthwise) |
+| **NEXA Home** | Agentic 10-foot Fire TV companion translating household goals into adaptive daily schedules via sub-second in-memory LangGraph orchestration. | Python, FastAPI, LangGraph, React, Vite, TypeScript, Tailwind CSS, WebSockets | [Live Demo](https://nexa-home.onrender.com) · [GitHub](https://github.com/ufuos/nexa_home) |
+| **CropGuard AGENTIC** | Offline-first agronomy diagnostic system running computer vision models and diagnostic agents on edge devices with WebAssembly (WASM). | WASM, Computer Vision, Edge AI, Autonomous Agents, Python, React | [Demo](https://df9fc47c.mydala.app) · [GitHub](https://github.com/ufuos) |
+| **LifePilot** | Autonomous background agent control center automating bill tracking, scheduling, and errand routing with Human-in-the-Loop approval queues. | Python, Django, LangGraph, Redis, React Native, Expo | [Demo](https://0826efce.mydala.app) · [GitHub](https://github.com/ufuos) |
 
 <p align="center"> 🔗 <a href="https://github.com/ufuos?tab=repositories">More Projects on GitHub</a> </p>
 
@@ -121,40 +116,29 @@ Key technical capabilities unlocked through advanced Generative AI training with
 
 ## 🧰 Technical Stack
 <p align="center">
- <img src="https://skillicons.dev/icons?i=python,django,nodejs,express,react,tailwind,mongodb,postgres,docker,git,github,postman,bubble" />
+ <img src="https://skillicons.dev/icons?i=python,fastapi,django,react,ts,tailwind,postgres,redis,mongodb,docker,git,github,postman" />
 </p>
 
-**Backend:** Django · Django REST Framework · Node.js · Express · LangChain · LangGraph  
-**Frontend (Web):** React.js · Tailwind CSS · ES6+ JavaScript  
-**Mobile (Cross-Platform):** React Native · Expo  
-**Databases:** MongoDB · PostgreSQL · MySQL  
-**AI & Automation:** AI Agents · n8n · Zapier · Make  
-**No-Code / Low-Code:** Bubble.io  
-**DevOps:** Git · GitHub · Docker  
+**AI & Agents:** LangGraph · LangChain · Multi-Agent Orchestration · RAG · OpenAI API  
+**Backend:** FastAPI · Django · Django REST Framework · Celery · Redis  
+**Automation:** n8n · Make · Webhooks · Event-Driven Pipelines  
+**Frontend:** React.js · TypeScript · Vite · Tailwind CSS  
+**Databases:** PostgreSQL · PGVector · MongoDB · MySQL  
+**DevOps & Monitoring:** Docker · GitHub Actions CI/CD · Helm · Prometheus · Grafana  
 
 ---
 
-## 🔄 AI Agent & Workflow Diagrams
-<p align="center">
- <img src="https://www.plantuml.com/plantuml/svg/SoWkIImgAStDuKhEIImkLaZCJb9J4v9oYfEIImkLaZCJb9J4v9oYfFIImkLaZCJb9J4v9oYfDIb9J4v9oYfDIb9J4v9oYfB0FCEImkLaZCJb9J4v9oYfB0" alt="LangChain AI Workflow Diagram" width="700"/>
-</p>
-<p align="center">
- <em>Example: AI Agent Decision Workflow (replace with your actual LangChain workflow)</em>
-</p>
-
----
-
-## 🤝 Connect With Me
+## 🤝 Explore My Work
 <p align="center">
  <a href="https://ufuosportfolio.onrender.com">
   <img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=react&logoColor=white"/>
  </a>
- <a href="https://linkedin.com/in/ufuoma-ogedegbe-b14250100">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
- </a>
  <a href="https://github.com/ufuos">
   <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
  </a>
+</p>
+<p align="center">
+ <em>For project inquiries via Upwork, please reach out directly through Upwork Messages before starting a contract.</em>
 </p>
 
 <p align="center">
