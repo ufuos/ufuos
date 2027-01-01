@@ -149,6 +149,9 @@ _Industry-recognized certifications across backend engineering, AI systems, and 
 
 ## 🤝 Explore My Work
 <p align="center">
+  <a href="https://www.upwork.com/freelancers/~0181b8172e83234fdd">
+    <img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
+  </a>
   <a href="https://github.com/ufuos">
     <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
