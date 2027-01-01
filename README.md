@@ -30,10 +30,10 @@ I build **production-grade AI agent systems, stateful multi-agent workflows, sec
 
 ```mermaid
 flowchart LR
-    U[User / Webhook] --> API[FastAPI / Django REST]
-    API --> LG[LangGraph Orchestrator]
-    LG --> RAG[(PGVector / RAG)]
-    LG --> HITL{HITL Approval Gate}
-    HITL -->|Approved| N8N[n8n / Make Pipelines]
-    LG --> REDIS[(Redis / Celery Queue)]
-    API --> OBS[Prometheus & Grafana]
+    U["User / Webhook"] --> API["FastAPI / Django REST"]
+    API --> LG["LangGraph Orchestrator"]
+    LG --> RAG[("PGVector / RAG")]
+    LG --> HITL{"HITL Approval Gate"}
+    HITL -- "Approved" --> N8N["n8n / Make Pipelines"]
+    LG --> REDIS[("Redis / Celery Queue")]
+    API --> OBS["Prometheus and Grafana"]
